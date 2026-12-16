@@ -1,6 +1,8 @@
 # MailGuard — Email Security Checker
 
 A responsive, browser-based educational project that checks pasted email text for common phishing warning signs.
+
+
 Live Demo - https://zyrusvoid.github.io/MailGuard-Email-Security-Checker/
 
 ## Features
