@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Educational email phishing warning checker"><title>MailGuard | Email Security Checker</title>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><header><a class="brand" href="#">◈ MAIL<span>GUARD</span></a><small>EDUCATIONAL SECURITY TOOL</small></header>
+<main><section class="intro"><p class="eyebrow">EMAIL SAFETY / PHISHING AWARENESS</p><h1>Think before<br><span>you click.</span></h1>
+<p>Review an email for common phishing warning signs. MailGuard checks the text you provide and explains indicators that may deserve a closer look.</p>
+<aside>◈ Your analysis runs in this browser. Your email text is not uploaded to a server.</aside></section>
+<div class="workspace"><form id="form"><p class="eyebrow">01 / EMAIL DETAILS</p><h2>Inspect an email</h2>
+<label for="sender">Sender email address <small>(optional)</small></label><input id="sender" placeholder="support@example.com">
+<label for="subject">Email subject <small>(optional)</small></label><input id="subject" placeholder="Urgent: Verify your account">
+<label for="body">Email message</label><textarea id="body" rows="10" required placeholder="Paste the email message here..."></textarea>
+<button type="submit">Analyse email ↗</button><button type="reset" class="secondary">Clear fields</button>
+<p class="hint">Do not paste passwords, verification codes or confidential information.</p></form>
+<section class="results" aria-live="polite"><div id="empty"><p class="eyebrow">02 / SECURITY REPORT</p><h2>Your report will appear here.</h2><p>Enter an email and select Analyse email to see possible warning signs.</p></div>
+<div id="report" hidden><p class="eyebrow">02 / SECURITY REPORT</p><h2>Analysis results</h2><div class="score"><strong id="score">0</strong><div><b id="level">Review recommended</b><p id="summary"></p></div></div><h3>Detected indicators</h3><ul id="findings"></ul><aside id="advice"></aside><button id="again" class="secondary" type="button">Analyse another email</button></div></section></div>
+<section class="how"><p class="eyebrow">HOW IT WORKS</p><div><article><b>01</b><h3>Provide the text</h3><p>Paste the sender, subject and message.</p></article><article><b>02</b><h3>Check indicators</h3><p>Rules look for urgency, suspicious requests and links.</p></article><article><b>03</b><h3>Review carefully</h3><p>Verify unexpected requests independently.</p></article></div></section>
+<footer>MAILGUARD · STUDENT PROJECT <span>Educational tool only. It cannot confirm whether an email is safe or malicious.</span></footer></main></body></html>
